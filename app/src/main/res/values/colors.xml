@@ -1,0 +1,28 @@
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="colorPrimary">#6F2CF5</color> <!-- Main app color -->
+    <color name="colorPrimaryDark">#5A23C9</color> <!-- Darker shade for status bar / toolbar -->
+    <color name="colorPrimaryLight">#8A53FF</color> <!-- Lighter variant for accents / buttons -->
+
+    <!-- Secondary Brand Colors -->
+    <color name="colorSecondary">#FF9800</color> <!-- Accent color for highlights -->
+    <color name="colorSecondaryDark">#F57C00</color>
+    <color name="colorSecondaryLight">#FFB347</color>
+
+    <!-- Neutral Colors -->
+    <color name="colorBlack">#FF000000</color>
+    <color name="colorWhite">#FFFFFFFF</color>
+    <color name="colorGrayLight">#F5F5F5</color> <!-- Background / cards -->
+    <color name="colorGray">#999999</color> <!-- Secondary text / icons -->
+    <color name="colorGrayDark">#424242</color> <!-- Strong text / dividers -->
+
+    <!-- Semantic / Feedback Colors -->
+    <color name="colorSuccess">#4CAF50</color> <!-- Achievements / positive feedback -->
+    <color name="colorWarning">#FFC107</color> <!-- Warnings / cautions -->
+    <color name="colorDanger">#CB2027</color> <!-- Errors / critical -->
+    <color name="colorInfo">#2196F3</color> <!-- Info messages / highlights -->
+
+    <!-- Transparent / Overlay Colors -->
+    <color name="colorOverlayBlack80">#CC000000</color> <!-- 80% opacity black -->
+    <color name="colorOverlayWhite50">#80FFFFFF</color> <!-- 50% opacity white -->
+</resources>
